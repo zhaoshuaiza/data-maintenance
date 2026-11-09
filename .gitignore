@@ -5,3 +5,6 @@
 # 临时文件
 *.tmp
 .DS_Store
+
+# 本地备份（含原始镜像，60MB+，仅本机回滚用）：不入库
+.workbuddy/backup/
