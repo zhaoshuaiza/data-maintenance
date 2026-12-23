@@ -5,7 +5,7 @@
     "03_final_results": {
       "folder_id": "folder_7518594032215728",
       "source_dir": "E:\\Work Buddy\\交易学习\\wiki\\syntheses",
-      "rule": "所有 .md 文件（含 README.md）"
+      "rule": "wiki/ 下全部正式 .md（排除隐藏目录、_ 前缀临时/工作文件；syntheses 保留 basename，其余使用相对路径 __ 标题避免重名）"
     },
     "02_my_experience": {
       "folder_id": "folder_7518593935748401",
@@ -161,52 +161,1505 @@
     },
     "月风-全书提及书目与人物索引-复核版.md": {
       "folder": "02",
-      "mtime": "2026-11-05T22:25:01.000Z",
+      "mtime": "2026-11-05T22:25:01.427Z",
       "size": 191853,
-      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3fcfcce80d22f18965b4ed03198647e8001aafdac60024d2",
-      "last_sync": "2026-11-06T23:36:44.000Z"
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d38343ffe13a6cda55f7fd15340e7c80001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
     },
     "月风-全书提及书目与人物索引.md": {
       "folder": "02",
-      "mtime": "2026-11-05T20:05:18.000Z",
+      "mtime": "2026-11-05T20:05:18.638Z",
       "size": 23265,
-      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2acd027907ff8666ae71ee7c4691b0fa001aafdac60024d2",
-      "last_sync": "2026-11-06T23:36:44.000Z"
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_983dc862e0e012327605011d3575bf3e001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
     },
     "月风-全书精读-总览.md": {
       "folder": "02",
-      "mtime": "2026-11-06T20:58:32.000Z",
+      "mtime": "2026-11-06T20:58:32.244Z",
       "size": 10021,
-      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_328f610f36227f8f6735bc310a34c422001aafdac60024d2",
-      "last_sync": "2026-11-06T23:36:44.000Z"
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9f1bb4c11b0d3c81bc85c14a2eec1283001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
     },
     "月风-回扫核验记录.md": {
       "folder": "02",
-      "mtime": "2026-11-06T20:55:41.000Z",
+      "mtime": "2026-11-06T20:55:41.367Z",
       "size": 10434,
-      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8b18ef80700ff2d1932080fbed686765001aafdac60024d2",
-      "last_sync": "2026-11-06T23:36:44.000Z"
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3da3c19720dccde967565fdcc3689c8b001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
     },
     "月风-精读笔记-阶段一.md": {
       "folder": "02",
-      "mtime": "2026-11-05T20:05:45.000Z",
+      "mtime": "2026-11-05T20:05:45.027Z",
       "size": 7810,
-      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fb7a7685303435e977b83ec6a62a65ab001aafdac60024d2",
-      "last_sync": "2026-11-06T23:36:44.000Z"
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bd3f04166764fe0db923a3376d7690d2001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
+    },
+    "月风-图注模板校勘记录.md": {
+      "folder": "02",
+      "mtime": "2026-11-30T14:17:02.185Z",
+      "size": 8106,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_5837dae3ebcc274db779dd65861e5598001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
+    },
+    "月风-技能拆分方案.md": {
+      "folder": "02",
+      "mtime": "2026-11-30T14:21:56.147Z",
+      "size": 9111,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_91a37daeaaa797b5f40be2f8898f8b5d001aafdac60024d2",
+      "last_sync": "2026-12-01T13:37:58.931Z"
+    },
+    "market__知识库复盘_20261203.md": {
+      "folder": "03",
+      "mtime": "2026-12-03T14:56:47.752Z",
+      "size": 6063,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_962ab613a9600bbf349d22908c8ed156001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261203.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "review__theory__复盘汇总.md": {
+      "folder": "03",
+      "mtime": "2026-12-23T11:03:31.000Z",
+      "size": 3581,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3b95baf06eb865af07502a16e2401531001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\review\\theory\\复盘汇总.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__知识库复盘_20261202.md": {
+      "folder": "03",
+      "mtime": "2026-12-02T13:58:35.187Z",
+      "size": 6003,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4fccefd1c9569bffe2390d35443e1398001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261202.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "meta__progress__书籍蒸馏进度.md": {
+      "folder": "03",
+      "mtime": "2026-12-23T11:02:38.000Z",
+      "size": 12902,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_c513acc898697fb8fef11de3fba662c2001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\meta\\progress\\书籍蒸馏进度.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__strategies__策略总览.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:27:40.754Z",
+      "size": 3511,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_38ff83401ef55f5db8a472c3776cca4a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\strategies\\策略总览.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "hot.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:28:45.150Z",
+      "size": 11258,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2596b99de74b45322b85618b68c52ac8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\hot.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__reports__monthly__2026-11.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:28:40.116Z",
+      "size": 9448,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8c4142f875d1c81745c26dcdc83ae742001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\reports\\monthly\\2026-11.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261201.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:32:52.376Z",
+      "size": 6410,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b7da766d0793e34ec5cd8f3fa628aa44001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261201.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__strategies__S3-高位分歧回避.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:27:40.749Z",
+      "size": 3651,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8ed9d050ec3a2c8995017515951cd973001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\strategies\\S3-高位分歧回避.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261128.md": {
+      "folder": "03",
+      "mtime": "2026-11-27T16:04:26.892Z",
+      "size": 5910,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_1d35e14f7403a7acd7ed035f4af1a0ee001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261128.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__strategies__S1-主线首板跟随.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:27:40.742Z",
+      "size": 3614,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_47bcb61c2a74911b7fc71bc1c87733fa001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\strategies\\S1-主线首板跟随.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__strategies__S2-主线连板梯队.md": {
+      "folder": "03",
+      "mtime": "2026-12-01T13:27:40.745Z",
+      "size": 3794,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8cf154c5e2eb2e77eb5f78f1ea0ffc30001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\strategies\\S2-主线连板梯队.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__0止损如何克服贪婪和恐惧.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:43:20.040Z",
+      "size": 21820,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fa4dcaf441a91ae3087e905926f05e89001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\0止损如何克服贪婪和恐惧.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__20一看就懂的日本蜡烛图技术全图解.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:41:45.318Z",
+      "size": 19124,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2ac6de0dc9b14ee2353708420b253620001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\20一看就懂的日本蜡烛图技术全图解.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__19投资的原则.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:42:51.894Z",
+      "size": 23526,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_35d9fd29c972b86892e311126588c380001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\19投资的原则.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__15散户克庄.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:27:20.766Z",
+      "size": 18768,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9e4e9652a3a26cd1ace2963aa6872605001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\15散户克庄.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__13股票量化交易的.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:22:22.685Z",
+      "size": 23383,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d109d6caa58db4c62101d6d43e7d978f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\13股票量化交易的.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__14像巴菲特一样投资.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T18:20:59.830Z",
+      "size": 22159,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d29fe1dfcaa745d024c49c1e51d319fa001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\14像巴菲特一样投资.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__10股市无敌.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:31:02.967Z",
+      "size": 21040,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_73d456bf2d54feffe7a308d7e4e34bca001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\10股市无敌.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261125.md": {
+      "folder": "03",
+      "mtime": "2026-11-25T15:44:15.866Z",
+      "size": 5863,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_79bd63c338ec8da4f3fa555a8a4b5008001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261125.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__12庄家意图.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:27:01.638Z",
+      "size": 19999,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f928c0c68c6d7c2166c4052d96bdf30b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\12庄家意图.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__11庄家克星职业操盘手解析坐庄全过程.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:28:31.376Z",
+      "size": 22660,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3f76ab05c356969053aa12307d79bb35001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\11庄家克星职业操盘手解析坐庄全过程.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__91股市博弈论.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:19:03.599Z",
+      "size": 17800,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_acaef673c8750f9bbc8d86ce0bf04815001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\91股市博弈论.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__93股价波动原理与箱体理论.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:19:41.301Z",
+      "size": 21635,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_e2c9e1d5ae77139202a8239cb7e4786a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\93股价波动原理与箱体理论.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__89主力操盘手法揭秘.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:17:55.612Z",
+      "size": 18307,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_db0b501e238b83f805ee683fd0d5558f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\89主力操盘手法揭秘.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__87高胜算操盘II.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:16:48.046Z",
+      "size": 26620,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d0c9981b9bf37ee1ce6c23c6e1c8772e001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\87高胜算操盘II.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__90神奇的三角形操盘法.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:18:27.707Z",
+      "size": 17852,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_66b06cdd41c636365c02683e96bc53de001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\90神奇的三角形操盘法.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__88市场轮廓理论.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:17:22.889Z",
+      "size": 19011,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_1154797939fb56da95e14287d1df181f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\88市场轮廓理论.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__9跟錢做朋友向日本股神學習影響一生的致富觀打通金錢通道的理財.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:06:18.164Z",
+      "size": 22186,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_086b9ab4ec183f149346e3cd614c9f99001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\9跟錢做朋友向日本股神學習影響一生的致富觀打通金錢通道的理財.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__86高胜算反弹操盘法.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:04:10.421Z",
+      "size": 23298,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2862d8d35843c419d5a03cfcde00870f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\86高胜算反弹操盘法.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__101即将出现的交易机会TradesAbouttoHappe.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:10:53.010Z",
+      "size": 23161,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fb25d02f3245511fc17cbb2dab3ae4fa001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\101即将出现的交易机会TradesAbouttoHappe.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__85慢即是快.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:04:06.216Z",
+      "size": 19889,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f5b063cfeecf754d77b8610cfe9c9b76001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\85慢即是快.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261123.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T13:58:32.437Z",
+      "size": 5824,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ef1a5e2f99dcb537ce0d8c7f47a37157001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261123.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__8柏基投资之道--李正--2025.md": {
+      "folder": "03",
+      "mtime": "2026-11-23T14:00:29.795Z",
+      "size": 35402,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7d3a8a0c9e73fdc70c813816761ff170001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\8柏基投资之道--李正--2025.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__83金融心理学.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T09:07:57.690Z",
+      "size": 22538,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b9b0cfecdaf201a073600b3c78794bd5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\83金融心理学.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__84窥破天机.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T09:10:23.986Z",
+      "size": 25479,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_630080c0ad58b9de1854dbcc36991a2c001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\84窥破天机.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__42b量柱擒涨停股市天经之一·黑马王子.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T09:05:15.309Z",
+      "size": 30500,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b58930f38ac2c3ea034bd509fdec3e28001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\42b量柱擒涨停股市天经之一·黑马王子.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__36淘股吧.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:59:23.202Z",
+      "size": 26746,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_11ee266c57e71f1843b16e84a5928260001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\36淘股吧.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__30通向财务自由之路.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:44:11.569Z",
+      "size": 30600,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_297c60bd5e121c275cd23da5959d8b4f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\30通向财务自由之路.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__31市场奇才.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:57:24.743Z",
+      "size": 24507,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9dafda1ddcb3fd82a1a80618a97ec16e001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\31市场奇才.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__22简简单单做股票.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:43:20.747Z",
+      "size": 29002,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7dbe741ecdc8b121d597c1600b887d54001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\22简简单单做股票.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__17著名游资悟道心得.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:43:16.052Z",
+      "size": 29341,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8ec37f91de0a0e18ad15ba8cc48586de001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\17著名游资悟道心得.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__26月风.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:41:00.783Z",
+      "size": 30013,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2819bf2e546ecff1d004837f4217cbff001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\26月风.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__16股市投机讲义之.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T08:43:11.071Z",
+      "size": 28428,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b5b3670f8e7b96c4827e4be06482a98a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\16股市投机讲义之.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__5股票投资入门与实战技巧.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T06:41:36.106Z",
+      "size": 10296,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d4fedb1d1def751e53b212b0f211002d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\5股票投资入门与实战技巧.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__7大道无形段永平刘若愚.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T06:39:47.841Z",
+      "size": 22418,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_e47f70a527cdbe2a78f43097c223b4c8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\7大道无形段永平刘若愚.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__4因子投资石川刘洋溢连祥斌.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T06:35:46.616Z",
+      "size": 13962,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7acaa3d04dfc33087130a1eb13ab4acb001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\4因子投资石川刘洋溢连祥斌.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__3趋势2030.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T06:34:18.143Z",
+      "size": 16452,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7572f314fce661187eb71e91d0210361001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\3趋势2030.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__100股市交易心理学.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T05:15:34.427Z",
+      "size": 15713,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_399e47877586fd3d7e144fb3f56a8ce8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\100股市交易心理学.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__2超越金融.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T05:12:30.226Z",
+      "size": 16809,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_c8613f01a09f42d9e94183d48ad04a3f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\2超越金融.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__82金融交易学.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:56:05.132Z",
+      "size": 24662,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_a2436092e0e581a3bcaa8e72f590a93f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\82金融交易学.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "deep-read__6股市稳赚.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T05:09:53.329Z",
+      "size": 12670,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_84f37e45773623e2e5c31cdebc48ffba001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\deep-read\\6股市稳赚.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "log.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:37:01.054Z",
+      "size": 326226,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7c3093959044d4e2d1662c6b68fe77a4001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\log.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__量化交易·万物皆可量化的边界争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:35:53.602Z",
+      "size": 3319,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_88546288ff45e823f8fabda640d4f74a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\量化交易·万物皆可量化的边界争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "index.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:36:45.893Z",
+      "size": 108016,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_59d7b9976254aba5fc88626855f22ecd001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\index.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__量化交易·策略收益口径与可复制性审查.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:36:03.068Z",
+      "size": 2918,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_59dab6dccd6e3fcee84a7e4afd704754001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\量化交易·策略收益口径与可复制性审查.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量化交易·阿尔法量化与因子.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:35:35.799Z",
+      "size": 3469,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7d6b4fb87d9315f28c5dab728d89c29b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量化交易·阿尔法量化与因子.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量化交易·基本面量化.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:35:07.317Z",
+      "size": 3085,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2d71f3ec6f451213f28292283d89442b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量化交易·基本面量化.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量化交易·资产配置量化.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:35:15.992Z",
+      "size": 3201,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_6c8e5666903c32fc9edeef11d26cdcdb001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量化交易·资产配置量化.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量化交易·贝塔量化与趋势追踪.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:35:45.402Z",
+      "size": 3344,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_1a54b175acbad931cf0c14b47f47be08001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量化交易·贝塔量化与趋势追踪.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__稳赚股·一年涨三倍可复制性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:01:13.755Z",
+      "size": 4590,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ac5e932967cafa532d2bfc74afc03c81001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\稳赚股·一年涨三倍可复制性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__GPT时代的量化交易.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:34:38.521Z",
+      "size": 3204,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b92b6429c535cf935cb8ed6a08d6380c001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\GPT时代的量化交易.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量化交易·五种策略分类框架.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:34:58.709Z",
+      "size": 3563,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_84e89ead40a5bbd704a85d8848b1424a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量化交易·五种策略分类框架.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__稳赚股·稳赚千倍收益争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:00:56.232Z",
+      "size": 4580,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_939dac6957d55bc73bf48ee31331338d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\稳赚股·稳赚千倍收益争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__稳赚股·100%获利公式争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T04:00:40.212Z",
+      "size": 4616,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7a97dafbe81b9818dbe527d7259d042e001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\稳赚股·100%获利公式争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·专家三张线图.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:57.443Z",
+      "size": 3448,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_c8cb13b8b9a61a48b79093d7ae28faa9001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·专家三张线图.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·投资禁忌清单.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:58:06.200Z",
+      "size": 4287,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_6b63c1fb8c5ce6ec483ecbcaa15c873a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·投资禁忌清单.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·投资基本功买卖时机.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:37.433Z",
+      "size": 3572,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bf9655735ebc375f38aba1ac5467eb09001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·投资基本功买卖时机.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·费米估算法.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:50.353Z",
+      "size": 3604,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_639c4e13574e14e31a924f9d2acb07b7001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·费米估算法.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·上涨股票两种模式.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:21.993Z",
+      "size": 3850,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ed103d92de91783c09dc5fc98f3a65f3001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·上涨股票两种模式.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·日常生活投资亮点发现.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:30.122Z",
+      "size": 3889,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_65cacd90e885b02dafd105ffbf55f93d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·日常生活投资亮点发现.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·小型股集中投资逻辑.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:14.125Z",
+      "size": 4482,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_2d382d43231d95bc94a801601386317a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·小型股集中投资逻辑.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__稳赚股·一年涨三倍股筛选.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:57:03.956Z",
+      "size": 5480,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9bf6124a9d118855fcd51d315128b19b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\稳赚股·一年涨三倍股筛选.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__挑出稳赚股的100%获利公式.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:56:41.575Z",
+      "size": 4903,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bb8f0748d61d856f33d35931ad7bf1c8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\挑出稳赚股的100%获利公式.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·股市陷阱识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:40:55.108Z",
+      "size": 6676,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_eebb080bfb3abf160a7037106ba3eae5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·股市陷阱识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·本金优先与风险第一.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:40:20.295Z",
+      "size": 4587,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bdbf839febf71598858cbfa62c95412c001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·本金优先与风险第一.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__先避风险·牛市见顶征兆可操作性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:39:38.763Z",
+      "size": 4369,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_afc162f206c1ae485df8538104d371b0001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\先避风险·牛市见顶征兆可操作性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__先避风险·消息背驰可预测性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:39:25.421Z",
+      "size": 3938,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_610ba31d76924e6a27fa57066b6a106a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\先避风险·消息背驰可预测性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__先避风险·止损点参数有效性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:39:17.759Z",
+      "size": 4393,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_45badd0410554ff989fa3f44a001c2d8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\先避风险·止损点参数有效性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·保住本金的纪律.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:39:01.309Z",
+      "size": 5223,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_062c3a1ce21184540653286de3388a45001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·保住本金的纪律.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·风险防范技巧.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:38:48.327Z",
+      "size": 6238,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fe018e15ab01400e814a869c51a35190001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·风险防范技巧.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·谣言股评跟风辨析.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:38:37.935Z",
+      "size": 5377,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_701b6f954cc2c7dafa31f44fb77651a5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·谣言股评跟风辨析.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__先避风险·股市风险类型识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:38:15.740Z",
+      "size": 5672,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4eb71050e26c42c8150ad3726e3129ff001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\先避风险·股市风险类型识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__先避风险后赚钱（八招防范股市风险）.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T03:37:51.257Z",
+      "size": 4578,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_1dc1566743fac55cd897812887e413b7001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\先避风险后赚钱（八招防范股市风险）.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__螺旋规律·预测理论自我消解争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:56:38.047Z",
+      "size": 4692,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_789c9710eeadbdc66d18e040bec8f752001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\螺旋规律·预测理论自我消解争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__螺旋规律·黄金比率测市可验证性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:56:29.254Z",
+      "size": 4852,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bc1b10dc1d02147f08b38b3563483bfb001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\螺旋规律·黄金比率测市可验证性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__螺旋规律·神奇数字预测有效性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:56:18.055Z",
+      "size": 5272,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_0bfc22de25f733be90c86f2bcb6b91fe001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\螺旋规律·神奇数字预测有效性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·螺旋历法应用.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:55:52.283Z",
+      "size": 5906,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_80cf29e259a04c5a2bc283517e163ef6001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·螺旋历法应用.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·太极螺旋周期.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:55:40.188Z",
+      "size": 5834,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9ac597ed699a6549e94f75c4a3973069001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·太极螺旋周期.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·波浪理论数学基础.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:55:27.887Z",
+      "size": 5985,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ce5b2ad5686822539b27b87803744ad4001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·波浪理论数学基础.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·黄金比率时间分割.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:55:10.262Z",
+      "size": 5831,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4d7e475978b3a4b4df467c408daae8f2001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·黄金比率时间分割.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·主宰数字与波动周期.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:54:56.818Z",
+      "size": 6719,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_97b07963fe48e759f20c824b430731cc001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·主宰数字与波动周期.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__螺旋规律·神奇数字与市场结构.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:54:43.238Z",
+      "size": 5692,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4bcefe9128e4d44f9adc99946d311a08001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\螺旋规律·神奇数字与市场结构.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__螺旋规律（股市与汇市的预测）.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:54:19.326Z",
+      "size": 5718,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_75c75a60845bea4f87befff4f9dfa835001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\螺旋规律（股市与汇市的预测）.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价量入门·量在价先与提前预测断言争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:28:17.753Z",
+      "size": 4287,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_38e2eb1b1936c4b4abde9659eb3fc990001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价量入门·量在价先与提前预测断言争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价量入门·形态多义与主力叙事可证伪争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:28:08.834Z",
+      "size": 4433,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_e7b202f632c86d23884b7cfa4c8a66ee001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价量入门·形态多义与主力叙事可证伪争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价量入门·放量看涨与对倒出货争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:27:59.162Z",
+      "size": 4491,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_a69fd2d0a0aaabfd81d9894de7601959001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价量入门·放量看涨与对倒出货争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·底部顶部量能特征.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:26:48.341Z",
+      "size": 5244,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_637410f66fcefc0b86558316747d8d91001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·底部顶部量能特征.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·格兰威尔量价八准则.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:26:38.566Z",
+      "size": 5780,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_39e60515765e4ac7b207d801ee96e123001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·格兰威尔量价八准则.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·缩量的市场含义.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:26:28.236Z",
+      "size": 4680,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_648dbdb998adb4f422f9cac4b3777782001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·缩量的市场含义.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·放量四型辨识.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:26:11.639Z",
+      "size": 6136,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_15d0199154a51d29d12dd2215e7be7d6001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·放量四型辨识.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·主力控盘四阶段与操盘手法识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:25:38.718Z",
+      "size": 5400,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7e8f7f4e8cf47613ca0ad0fdb8ef32d8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·主力控盘四阶段与操盘手法识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价量入门·成交量概念与市场信息.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:25:29.578Z",
+      "size": 5478,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8efa53dd797e5e0a448bc333c5dbcac7001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价量入门·成交量概念与市场信息.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__价量入门两星期.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:25:10.479Z",
+      "size": 4525,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_420d7cc7f78d9ec091cc5c2fc1a06ecf001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\价量入门两星期.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价值投资秘密·基金经理可识别性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:09:02.314Z",
+      "size": 5687,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f8223b19d22acc2cfe2f7210f19ddbe8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价值投资秘密·基金经理可识别性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价值投资秘密·价值加权指数有效性争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:08:52.097Z",
+      "size": 5341,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_0866ee9b4fabbe59f7af3ea956e7762a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价值投资秘密·价值加权指数有效性争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__价值投资秘密·能否击败市场争议.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:08:37.090Z",
+      "size": 4869,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f4c306c2a9331e4013eabb87a6d8bf68001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\价值投资秘密·能否击败市场争议.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·长期持有的B计划.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:08:21.356Z",
+      "size": 5059,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8b1ab01ef915d31334e1d2301bf79afc001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·长期持有的B计划.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·价值加权与神奇公式排序.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:08:11.666Z",
+      "size": 5450,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9e9eaeddaedcc782bbd555caffee149f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·价值加权与神奇公式排序.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·市值加权缺陷与纠正指数.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:07:56.093Z",
+      "size": 4896,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_24737f6b3555e01873753488684ade97001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·市值加权缺陷与纠正指数.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·小市值与特殊事件选股优势.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:07:45.889Z",
+      "size": 4928,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_23a3e156bab9d4eb2e91aee692e70474001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·小市值与特殊事件选股优势.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__价值投资的秘密（小投资者战胜基金经理）.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:06:51.906Z",
+      "size": 4844,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_cbc33ba4e2ec68dd33e1428b4b3148e6001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\价值投资的秘密（小投资者战胜基金经理）.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·安全边际与价值本源.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:07:20.295Z",
+      "size": 4499,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_02235640d988ba60e8a1f06c5695077b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·安全边际与价值本源.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价值投资秘密·无风险收益率门槛与跳过难估公司.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T02:07:36.256Z",
+      "size": 4452,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_b9727d546ed60b46cca7eb32642b9de1001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价值投资秘密·无风险收益率门槛与跳过难估公司.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261122.md": {
+      "folder": "03",
+      "mtime": "2026-11-22T01:58:48.314Z",
+      "size": 5750,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9aa9db96ce235c888021ccaf91988e88001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261122.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "comparisons__量柱体系·wiki与OCR交叉验证.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:52:25.169Z",
+      "size": 28470,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8adb79efe11a531f8263cac836786552001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\comparisons\\量柱体系·wiki与OCR交叉验证.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__量柱体系可信度审查.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:51:25.221Z",
+      "size": 7855,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4e977478227e7b3afac180d6db9a15ba001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\量柱体系可信度审查.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__伏击大赛战绩口径矛盾.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:51:17.424Z",
+      "size": 4465,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7fc09124c785c6c79da5303e88630965001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\伏击大赛战绩口径矛盾.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__量柱体系适用边界审查.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:50:59.049Z",
+      "size": 6874,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ccf82f25e163ea375b24415d3bc2335a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\量柱体系适用边界审查.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__计划交易与知行合一.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:50:26.063Z",
+      "size": 3898,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_71b0e8807bccd666669aaa57bfd71c3b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\计划交易与知行合一.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__大盘可测个股需保守.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:50:26.566Z",
+      "size": 3254,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fc56e4902f199aafe0a16b01c7ccf01b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\大盘可测个股需保守.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__大道至简反神秘化.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:50:18.181Z",
+      "size": 3066,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_315466632d6f6fca370276d2a1bcaf2f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\大道至简反神秘化.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__凹口平量定式不可形式化.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:49:59.436Z",
+      "size": 2970,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_df24973b5b0ac1d5d09d92ee761c2035001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\凹口平量定式不可形式化.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__三步择时超短边界.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:50:06.686Z",
+      "size": 3280,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_c2c622c67e734d08e342763b315073c6001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\三步择时超短边界.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__测幅公式缺乏样本外检验.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:38.812Z",
+      "size": 4301,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_48f5e6b9d069f3ed9f24938969f4e920001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\测幅公式缺乏样本外检验.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__预报精确到个位的断言审查.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:45.086Z",
+      "size": 4262,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d68d0f9430743eda23c598f55d143ace001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\预报精确到个位的断言审查.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__发烧柱.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:34.638Z",
+      "size": 3481,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_0ccc4f8aacb0481e8df79ea4fddb1745001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\发烧柱.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__选时比选股更重要.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:34.400Z",
+      "size": 3592,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_5f72df60d815919fcf968a7887b8b6d7001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\选时比选股更重要.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__逢低逢高金言.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:34.365Z",
+      "size": 3932,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9713f176cde6d4d62bb334222dc1de3a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\逢低逢高金言.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__先模拟验证再实战.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:34.330Z",
+      "size": 4534,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3c7031b03af02ded555c4497198eb8c5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\先模拟验证再实战.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__假黄金柱与假黄金劫.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:29.153Z",
+      "size": 3573,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_46456043c451052bce5ce8c9448ed4b3001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\假黄金柱与假黄金劫.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__量柱体系盘中即时操作边界.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:29.830Z",
+      "size": 4332,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bf757547173d8a256617a7399d687583001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\量柱体系盘中即时操作边界.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__梯量柱衰竭与顺边走势.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:22.569Z",
+      "size": 3623,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_a9e35cd96dc92dc3b1eec03c42c1b11a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\梯量柱衰竭与顺边走势.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__预报不等于伏击.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:21.410Z",
+      "size": 4583,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_cb8f800b54705ec6b64add4226618b55001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\预报不等于伏击.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__连续三根倍量柱宜观望.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:21.115Z",
+      "size": 3808,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_727f61c3af69948f5261708035750f8e001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\连续三根倍量柱宜观望.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__测幅目标失败与事后改口径.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:48:16.593Z",
+      "size": 4866,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3d263759da812f4e6dc67212d2156963001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\测幅目标失败与事后改口径.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__三级预报与盘前预报.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:46:12.319Z",
+      "size": 4154,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_6f9c53e908d720b03b4fcb968ad9fe51001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\三级预报与盘前预报.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__三维互动战法.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:46:26.110Z",
+      "size": 3437,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7f1976ab65386228dc3237aab87eab1a001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\三维互动战法.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__骑稳黑马三招.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:46:07.748Z",
+      "size": 5568,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_890854214be3721fcc37bbe6b52fead9001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\骑稳黑马三招.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量性转化三原则.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:46:04.151Z",
+      "size": 5884,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_a5975267db43261a53852a0e470b2088001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量性转化三原则.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__三维K线.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:56.552Z",
+      "size": 3507,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_996eba0c025886ba8bdc9a0bbcfe6cf8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\三维K线.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__三句话口诀.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:55.094Z",
+      "size": 3306,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_92bccb45d975dcf08ea48f9b228f5555001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\三句话口诀.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__钓鱼三部曲.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:48.313Z",
+      "size": 4457,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_1f9933f6c3e83e6fe83d135888cf3baf001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\钓鱼三部曲.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__休克疗法.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:42.913Z",
+      "size": 3925,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_6cf0b2a7e31adb025bd8f5afc47c01ed001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\休克疗法.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价升量缩.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:22.014Z",
+      "size": 3920,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_eb8ccfa0401162d62077e9f93ffa2573001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价升量缩.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__盘口三波形.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:30.010Z",
+      "size": 3679,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_70c2d246860b542e7834aee7eded44d8001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\盘口三波形.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量柱术语中的期货与杠杆辨伪.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:12.025Z",
+      "size": 5193,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f6a310d6c62b31f31edf14de673b61f2001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量柱术语中的期货与杠杆辨伪.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量性与七种量性柱.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:05.518Z",
+      "size": 4231,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_c6898b34cc8f56e54ab3283d60f57f09001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量性与七种量性柱.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量级.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:45:09.871Z",
+      "size": 3713,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f505f962448f5b828a6c9af17311149d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量级.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量形.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:44:54.306Z",
+      "size": 4142,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_76e76cf218c1f0258889e1690d6b87c2001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量形.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__股票资金流向分析.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:38:24.073Z",
+      "size": 1920,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_584b765ebcc5a2816b974e1f485908dd001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\股票资金流向分析.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__价柱.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:44:43.328Z",
+      "size": 3148,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bbdfc5f7f6ab81fe2388987c32fa88dd001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\价柱.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__量柱五性与三重序化.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T15:44:34.014Z",
+      "size": 4338,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_3b027ecdb22a95509b98ac7cce31c27f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\量柱五性与三重序化.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__选股决定盈亏.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:38:12.848Z",
+      "size": 1863,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_e1ca167d3f008054f87d8ef035df76df001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\选股决定盈亏.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__聪明的交易者：顺势而为与心态修炼.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:45.325Z",
+      "size": 1856,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_398f1c8b44fdf917786aa0152ac1664d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\聪明的交易者：顺势而为与心态修炼.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__选股决定盈亏·买入触发与选股核对表.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:30.783Z",
+      "size": 5975,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8a0d70c195fe8c7c987bf854658804ca001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\选股决定盈亏·买入触发与选股核对表.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__选股决定盈亏·建仓清仓形态识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:30.741Z",
+      "size": 5273,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_4b19c39ab6c2e9d2b6247099d4374634001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\选股决定盈亏·建仓清仓形态识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__选股决定盈亏·周期与季节性预测可信度.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:30.686Z",
+      "size": 4426,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_49ee53db2dfc9936157a1a676f937ca5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\选股决定盈亏·周期与季节性预测可信度.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__资金流向·DDX金叉优于MACD与均线金叉.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:18.017Z",
+      "size": 2991,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_16ab9b98c5ba6112901ede0aa37cdf0d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\资金流向·DDX金叉优于MACD与均线金叉.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__资金流向·庄家活动率99-77%主张.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:10.579Z",
+      "size": 3100,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_5871a01e21dff25a88f5ffe84bd1bd11001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\资金流向·庄家活动率99-77%主张.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "sources__聚沙成塔T+0交易绝杀技.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:03.503Z",
+      "size": 1695,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_42bc01cddda720a3a99497d70d782b7f001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\sources\\聚沙成塔T+0交易绝杀技.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__资金流向·股性资金量互证.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:37:00.057Z",
+      "size": 4546,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_9256d09e29102d4c1cc00551278f9350001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\资金流向·股性资金量互证.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__选股决定盈亏·图表与均线无效之争.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:59.715Z",
+      "size": 4808,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d9b554555aa9f5672a95e5340c3ac79e001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\选股决定盈亏·图表与均线无效之争.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__聪明的交易者·技术分析是否花架子.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:57.679Z",
+      "size": 4569,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_59332fdb71587dd945bd15bba5fbb196001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\聪明的交易者·技术分析是否花架子.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__选股决定盈亏·卖出与止损纪律.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:49.382Z",
+      "size": 5671,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_0d07fa5b58a9e7bd2bf8027ac081e171001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\选股决定盈亏·卖出与止损纪律.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__资金流向·主力四阶段与撤资识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:50.720Z",
+      "size": 5958,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fbb7c99a8d18f135c8a6e2b25c32b49d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\资金流向·主力四阶段与撤资识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__聪明的交易者·风险控制六成与10%止损.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:46.609Z",
+      "size": 3594,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_88f16ed0d8faec0bab94fb6303b1e878001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\聪明的交易者·风险控制六成与10%止损.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__资金流向·价量七形态与出货识别.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:33.020Z",
+      "size": 4641,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_bf7adb332ac730d4b0ff2f4d2243b150001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\资金流向·价量七形态与出货识别.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__聪明的交易者·心态修炼执行准则.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:35.124Z",
+      "size": 7555,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_50918a4a6b7316de3b6ed3d8c002ddad001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\聪明的交易者·心态修炼执行准则.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__选股决定盈亏·市场时机三尺度核对.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:28.200Z",
+      "size": 7448,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_e474aea5b9dd0fc3620d3695627fe473001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\选股决定盈亏·市场时机三尺度核对.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__聚沙成塔·出错认错与试探性进出的纠错纪律.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:23.296Z",
+      "size": 3405,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ff4a95a50715aa2a4aec9579519a4384001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\聚沙成塔·出错认错与试探性进出的纠错纪律.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__聚沙成塔·月线启动与趋势分型的选股判据.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:23.226Z",
+      "size": 3570,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_f608c4ae459b940bbdc287ed5f573f2d001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\聚沙成塔·月线启动与趋势分型的选股判据.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "claims__聚沙成塔·2%价差与日复利可复制性主张.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:23.340Z",
+      "size": 3067,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_fc151ecf0070334abf2b4d7f473a2fc1001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\claims\\聚沙成塔·2%价差与日复利可复制性主张.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__聚沙成塔·战略持久与战术速决的仓位分层.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:23.177Z",
+      "size": 4000,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ff80fd17d68f3efd7d11725c0322b6b5001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\聚沙成塔·战略持久与战术速决的仓位分层.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "concepts__选股决定盈亏·AD线累积派发指标.md": {
+      "folder": "03",
+      "mtime": "2026-11-20T14:36:12.732Z",
+      "size": 5656,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_8e207d4999b25cee116e5de8fb855660001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\concepts\\选股决定盈亏·AD线累积派发指标.md",
+      "last_sync": "2026-12-03T14:58:40.215Z"
+    },
+    "market__知识库复盘_20261206.md": {
+      "folder": "03",
+      "mtime": "2026-12-06T15:05:03.000Z",
+      "size": 6048,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_83c65e62c1ecf79ece6f150053ccb410001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261206.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__知识库复盘_20261208.md": {
+      "folder": "03",
+      "mtime": "2026-12-08T14:05:04.000Z",
+      "size": 6074,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_d11dd9b4523fd629f2a8e03ec3f2b183001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261208.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__知识库复盘_20261214.md": {
+      "folder": "03",
+      "mtime": "2026-12-14T11:34:26.000Z",
+      "size": 5939,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_7fbe509056f34847a421e228076f0886001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261214.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__知识库复盘_20261219.md": {
+      "folder": "03",
+      "mtime": "2026-12-19T07:16:42.000Z",
+      "size": 6210,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_ede846ecab3e011540f1f45df4f21e0b001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261219.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
+    },
+    "market__知识库复盘_20261223.md": {
+      "folder": "03",
+      "mtime": "2026-12-23T11:06:29.000Z",
+      "size": 6227,
+      "media_id": "markdown_cls1_9a59594923fe7253dfe6469d76b83406_55c5fd0b0df8f5453d9300414a745b44001aafdac60024d2",
+      "source_path": "E:\\Work Buddy\\交易学习\\wiki\\market\\知识库复盘_20261223.md",
+      "last_sync": "2026-12-23T11:09:02.442Z"
     }
   },
   "last_run": {
-    "time": "2026-11-09T14:07:01.000Z",
+    "time": "2026-12-23T11:09:02.442Z",
     "result": "success",
-    "reason": "规则修正 run（无上传）：02 目录同步范围收窄为蒸馏成果 .md，86 个 OCR/全文原料记录移入 excluded；ima 侧 86 个原料文件待用户在客户端手动删除（清单见 数据维护规则/ima-02文件夹-待手动删除清单.md，其中操盘手记5-5 的 ima 标题为乱码）",
-    "synced": 0,
-    "skipped": 0,
+    "reason": "Node 应急通道；同步 7，跳过 209，失败 0",
+    "synced": 7,
+    "skipped": 209,
     "failed": 0,
     "detail": {
-      "rule_change": true,
-      "excluded_count": 86,
-      "synced_total": 28,
-      "note": "用户反馈 OCR 原料错别字多。02 folder ima 侧 100 项 = 6 蒸馏 md（保留同步）+ 86 原料（建议手动删除）+ 8 截图（用户手动上传）。automation prompt 已更新为仅同步 .md 蒸馏成果"
+      "backup": "E:\\Work Buddy\\数据维护规则\\.workbuddy\\memory\\ima-sync-state.json.bak_20261223190902",
+      "failures": [],
+      "note": "仅处理最近 30 天新增/修改；03 目录 5 新增 + 2 修改 REPLACE；02 目录 8 个蒸馏 md 无变化全跳过；OCR 原料 .txt 不同步。"
     }
   },
   "excluded": {

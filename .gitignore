@@ -8,3 +8,6 @@
 
 # 本地备份（含原始镜像，60MB+，仅本机回滚用）：不入库
 .workbuddy/backup/
+
+# ima 同步状态备份（每次运行生成，可再生成）：不入库
+.workbuddy/memory/*.bak_*

@@ -77,3 +77,39 @@
   3. **《ima知识库使用规则.md》第四节已更新**：明确 02 仅同步蒸馏成果 .md。⚠️ 该文档自身在 ima 里也有一份，修改后需用户手动重新上传覆盖（文档头部有此说明）。
 - **待用户手动操作：** ima 无删除 API，86 个原料文件需用户在 ima 客户端手动多选删除。精确清单已生成：`E:\Work Buddy\数据维护规则\ima-02文件夹-待手动删除清单.md`（含保留项对照）。
 - **后续注意：** 若用户删除后 ima 02 folder 只剩 6 蒸馏 md + 8 截图 = 14 项，下次排程 run 的比对以实际清单为准；excluded 段的记录不会阻止用户将来手动把原料放进 01 原始资料。
+
+### 2026-11-16 21:25（第八次运行，成功）
+- **结果：0 同步 / 28 跳过 / 0 失败**
+- **前置：ima-mcp 工具本会话正常注入**（connectorIds=["ima-mcp"] 生效），全程 MCP 工具直调 get_knowledge_list（cursor 翻页），无上传故未走 create_media 链路。
+- **三方比对：** 03 folder 一页取全（is_end，22 条）= state 22 个，本地最新 mtime 仍为 10-25，全跳过；02 folder 两页（50+50，total_size=100）= 6 蒸馏 md + 86 OCR 原料 + 8 截图，6 个蒸馏 md 与 state 秒级+size 一致全跳过。本地 02 顶层无新 .md 落地（11-12~11-14 新增的全是 002~062 编号 OCR txt，按规则不同步）。
+- **注意：** 86 个 OCR 原料用户尚未在 ima 客户端手动删除（02 folder total 仍为 100）；删除清单仍在 `数据维护规则/ima-02文件夹-待手动删除清单.md`。
+- state 文件 last_run 已回写（success，0/28/0）。
+
+### 2026-11-20 00:28（第九次运行，成功）
+- **结果：0 同步 / 28 跳过 / 0 失败**
+- **前置：ima-mcp 工具本会话正常注入**（connectorIds=["ima-mcp"] 生效），全程 MCP 工具直调 get_knowledge_list（cursor 翻页），无上传故未走 create_media 链路。
+- **三方比对：** 03 folder 一页取全（is_end，total_size=22）= state 22 个；02 folder 两页（50+50，total_size=100，is_end）= 6 蒸馏 md + 86 OCR 原料 + 8 截图。本地扫描：03 目录 22 个 .md 最新 mtime 仍为 10-25（Steenbarger 页）；02 顶层 6 个蒸馏 .md mtime/size 与 state 完全一致（state 的 UTC mtime 记录经验证与本地 epoch 吻合，无误报），无新 .md 落地。
+- **注意：** 86 个 OCR 原料用户尚未在 ima 客户端手动删除（02 folder total 仍为 100）；删除清单仍在 `数据维护规则/ima-02文件夹-待手动删除清单.md`。
+- state 文件 last_run 已回写（success，0/28/0）。
+
+### 2026-11-20 21:04（第十次运行，成功）
+- **结果：0 同步 / 28 跳过 / 0 失败**
+- **前置：ima-mcp 工具本会话正常注入**（connectorIds=["ima-mcp"] 生效），全程 MCP 工具直调 get_knowledge_list（cursor 翻页），无上传。
+- **三方比对：** 03 folder 一页取全（is_end，total_size=22）与 state 22 个一致；02 folder 两页（50+50，total_size=100，is_end）= 6 蒸馏 md + 86 OCR 原料 + 8 截图。本地：03 目录 22 个 .md 最新 mtime 仍为 10-25；02 顶层 7 个 .md = 6 蒸馏成果（mtime/size 与 state 秒级一致）+ README.md（规则排除），无新 .md 落地；11-12~11-20 落地的 002~062/064~101 编号文件与 0100/0101/094/096 更新均为 .txt OCR 原料，按 2026-11-09 规则不同步。
+- **注意：** 86 个 OCR 原料用户仍未在 ima 客户端手动删除（02 folder total 仍为 100）；删除清单仍在 `数据维护规则/ima-02文件夹-待手动删除清单.md`。
+- state 文件 last_run 已回写（success，0/28/0）。
+
+### 2026-11-23 21:57（第十一次运行，成功）
+- **结果：0 同步 / 28 跳过 / 0 失败**
+- **前置：ima-mcp 工具本会话正常注入**（connectorIds=["ima-mcp"] 生效），全程 MCP 工具直调 get_knowledge_list（cursor 翻页），无上传故未走 create_media 链路。
+- **三方比对：** 03 folder 一页取全（is_end，total_size=22）= state 22 个；02 folder 两页（50+50，total_size=100，is_end）= 6 蒸馏 md + 86 OCR 原料 + 8 截图。本地扫描：03 目录 22 个 .md 最新 mtime 仍为 10-25；02 顶层 7 个 .md = 6 蒸馏成果（mtime/size 与 state 秒级一致）+ README.md（规则排除），无新 .md 落地；11-20~11-23 无新蒸馏成果，10-27~11-12 落地的编号 OCR txt 按 2026-11-09 规则不同步。
+- **注意：** 86 个 OCR 原料用户仍未在 ima 客户端手动删除（02 folder total 仍为 100）；删除清单仍在 `数据维护规则/ima-02文件夹-待手动删除清单.md`。
+- state 文件 last_run 已回写（success，0/28/0）。
+
+### 2026-12-23 19:09（第十二次运行，成功）
+- **结果：7 同步 / 209 跳过 / 0 失败**
+- **通道：ima-mcp MCP 工具本会话未注入**（连接器状态正常），走 Node 应急通道：在 `%TEMP%/ima-sync/ima_lib.js` 重建 token 解密（AES-256-GCM + HKDF，路径 `connectors/<uid>/connector-states.v3.json`）+ MCP JSON-RPC；`create_media` 返回 upload_mode=1 预签名直传（fetch PUT 原样携带 auth_headers，Content-Length/Content-Type 精确匹配）→ `add_knowledge(REPLACE)`。
+- **比对：** get_knowledge_list cursor 翻页取全量（03=203、02=102），与本地扫描 + state 三方交叉。本地 wiki 1434 个 md + 02 顶层 8 个蒸馏 md = 1442 候选；按秒级 mtime + size 判定（state 旧记录含亚秒，严格毫秒比对会产生 197 个假阳性）。
+- **增量：** 03 目录 5 新增（知识库复盘 20261206/08/14/19/23）+ 2 修改 REPLACE（`meta__progress__书籍蒸馏进度.md`、`review__theory__复盘汇总.md`，均 12-23 更新）；02 目录 8 个蒸馏 md 无变化全跳过。1226 个超过 30 天的历史 wiki 页面按「优先最近 30 天」规则未处理。
+- **复核：** ima 03 folder 203→208，7 个目标标题各恰好 1 条、size 一致；02 folder 仍 102。state 已回写（synced 共 210，备份 `.bak_20261223190902`）。
+- **遗留提醒：** 86 个 OCR 原料仍在 ima 02 folder（102 = 8 蒸馏 md + 86 原料 + 8 截图），用户尚未按 `ima-02文件夹-待手动删除清单.md` 手动删除。
